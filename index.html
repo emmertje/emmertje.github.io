@@ -1,2 +1,40 @@
-<h1> Hello worlddd<h1/>
-    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playful Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Creativity Methods</h1>
+        <p>Choose your Method</p>
+
+        <div class="buttons">
+            <button onclick="selectTimer(1)">Mindmap</button>
+            <button onclick="selectTimer(2)">Storyboard</button>
+            <button onclick="selectTimer(3)">3</button>
+            <button onclick="selectTimer(4)">4</button>
+            <button onclick="selectTimer(5)">5</button>
+            <button onclick="selectTimer(6)">6</button>
+        </div>
+
+        <div class="timer-box">
+            <h2 id="timer-title">Select a timer</h2>
+            <div id="timer">00:00</div>
+
+            <div class="controls">
+                <button onclick="startTimer()">Start</button>
+                <button onclick="pauseTimer()">Pause</button>
+                <button onclick="resetTimer()">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
