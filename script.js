@@ -1,10 +1,10 @@
 const timerDurations = {
-    1: 25,
-    2: 30,
-    3: 45,
-    4: 60,
-    5: 90,
-    6: 120
+    1: 1,
+    2: 2,
+    3: 3,
+    4: 4,
+    5: 5,
+    6: 6
 };
 
 let selectedTimer = null;

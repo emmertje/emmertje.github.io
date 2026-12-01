@@ -21,7 +21,8 @@ h1 {
 }
 
 p {
-    color: #777;
+    font-size: 30px;
+    color: #000000;
 }
 
 .buttons {
