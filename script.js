@@ -1,15 +1,21 @@
 const timerDurations = {
-    1: 1,
-    2: 2,
-    3: 3,
-    4: 4,
-    5: 5,
-    6: 6
+    1: 8,
+    2: 15,
+    3: 1,
+    4: 7,
+    5: 6,
+    6: 12
 };
 
 let selectedTimer = null;
 let timeLeft = 0;
 let interval = null;
+let sound = new Audio('universfield-new-notification-033-480571.mp3');
+
+function playSound () {
+	let sound = new Audio('universfield-new-notification-033-480571.mp3');
+	sound.play();
+}
 
 function selectTimer(number) {
     clearInterval(interval);
@@ -19,7 +25,7 @@ function selectTimer(number) {
     timeLeft = timerDurations[number] * 60;
 
     document.getElementById("timer-title").textContent =
-        "Timer " + number;
+        "Timer " ;
 
     updateDisplay();
 }
@@ -44,7 +50,7 @@ function startTimer() {
         if (timeLeft <= 0) {
             clearInterval(interval);
             interval = null;
-            alert("Timer finished!");
+            playSound ();
         }
     }, 1000);
 }
