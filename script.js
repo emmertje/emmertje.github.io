@@ -19,8 +19,23 @@ const timerNames = {
 let selectedTimer = null;
 let timeLeft = 0;
 let interval = null;
-let sound = new Audio('universfield-new-notification-033-480571.mp3');
 
+let sound = new Audio('./universfield-new-notification-033-480571.mp3');
+
+sound.preload = 'auto';
+
+function playSound() {
+    sound.currentTime = 0;
+}
+
+function unlockAudio() {
+    sound.play()
+        .then(() => {
+            sound.pause();
+            sound.currentTime = 0;
+        })
+        
+}
 
 function playSound() {
     sound.play()   
@@ -52,6 +67,7 @@ function startTimer() {
     if (selectedTimer === null || interval !== null) return;
     if (timeLeft <= 0) return;
 
+    unlockAudio();
     interval = setInterval(() => {
         timeLeft--;
         updateDisplay();
