@@ -1,18 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- character encoding -->
     <meta charset="UTF-8">
+
+<!-- change website based on different screen sizes -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Playful Learning</title>
+    <title>Practise Creativity Methods</title>
+
+<!-- links to the css file -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
+<!-- main container -->
     <div class="container">
+<!-- header of website -->
         <h1>Practise Creativity Methods</h1>
+<!-- instruction under header -->
         <p>Choose your Method</p>
 
+<!-- buttons with creativity methods -->
         <div class="buttons">
             <button onclick="selectTimer(1)">Mindmap</button>
             <button onclick="selectTimer(2)">Storyboard</button>
@@ -22,10 +30,15 @@
             <button onclick="selectTimer(6)">Reverse Brainstorming</button>
         </div>
 
+<!-- timer box under methods -->
         <div class="timer-box">
+
+<!-- shows the names of the selected method -->
             <h2 id="timer-title">Select a timer</h2>
+<!-- shows timer -->
             <div id="timer">00:00</div>
 
+<!-- timer control buttons -->
             <div class="controls">
                 <button onclick="startTimer()">Start</button>
                 <button onclick="pauseTimer()">Pause</button>
@@ -33,7 +46,8 @@
             </div>
         </div>
     </div>
-
+    
+<!-- links to Java Script file -->
     <script src="script.js"></script>
 </body>
 </html>

@@ -3,6 +3,7 @@ body {
     font-family: Arial, sans-serif;
     background: #01c2ae;
     color: #ffffff;
+/* puts content in center */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -15,16 +16,19 @@ body {
     max-width: 500px;
 }
 
+/* main heading */
 h1 {
     font-size: 36px;
     letter-spacing: 3px;
 }
 
+/* 'choose your method' */
 p {
     font-size: 20px;
     color: #ffffff;
 }
 
+/* put buttons in grid */
 .buttons {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -32,6 +36,7 @@ p {
     margin: 30px 0;
 }
 
+/* visual of buttons */
 button {
     border: none;
     padding: 20px;
@@ -40,9 +45,10 @@ button {
     background: #7fd100;
     color: white;
     cursor: pointer;
-    transition: 0.2s;
+    transition: 0.3s;
 }
 
+/* effect when hovering over button */
 button:hover {
     background: #fc6212;
     transform: scale(1.05);
@@ -55,22 +61,25 @@ button:hover {
     
 }
 
+/* timer display */
 #timer {
     font-size: 60px;
     font-weight: bold;
-    margin: 25px 0;
+    margin: 20px 0;
 }
 
 #timer-title {
     font-size: 40px;
 }
 
+/* timer control buttons placement */ 
 .controls {
     display: flex;
     justify-content: center;
     gap: 10px;
 }
 
+/* timer control buttons size */ 
 .controls button {
     font-size: 14px;
     padding: 12px 18px;
